@@ -1,0 +1,23 @@
+storm_name,sid,kind,note
+al_td51997,AL051997,derived,ATCF 5/1997
+al_td111999,AL111999,derived,ATCF 11/1999
+al_td142002,AL142002,derived,ATCF 14/2002
+al_td102007,AL102007,derived,ATCF 10/2007
+al_td22010,AL022010,derived,ATCF 2/2010
+al_td52010,AL052010,derived,ATCF 5/2010
+wp_td162008,WP162008,derived,ATCF 16/2008
+al20130916INV95,ALW12013,manual,13.9 km from INGRID
+al20140903INV90,ALW12014,manual,91.6 km from EDOUARD
+al20211006INV92,ALW12021,manual,no track within 1600 km
+al_namma032006,ALW12006,manual,NASA NAMMA invest
+al_namma052006,ALW22006,manual,NASA NAMMA invest
+al_namma062006,ALW32006,manual,NASA NAMMA invest
+al_pgi272010,ALW12010,manual,PREDICT genesis invest
+al_pgi302010,ALW22010,manual,PREDICT genesis invest
+al_pgi482010,ALW32010,manual,PREDICT genesis invest
+wp_itop072010,WPW12010,manual,ITOP invest
+wp_tcs0172008,WPW12008,manual,TCS-08 invest
+wp_tcs0252008,WPW22008,manual,TCS-08 invest
+wp_tcs0302008,WPW32008,manual,TCS-08 invest
+wp_tcs0492008,WPW42008,manual,TCS-08 invest
+wp_tcs0512008,WPW52008,manual,TCS-08 invest
